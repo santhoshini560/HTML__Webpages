@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body{
+            background-color: beige;
+        }
+        h1{
+            background-color: black;
+            color:burlywood;
+        } 
+        label{
+            display:flex;
+            margin-bottom: 10px;
+            font-weight: bold;
+            text-align: left;
+        }
+         form {
+           text-align: center;
+            background-color:white;
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+            height: 500px;
+            width: 400px;
+            margin: auto;
+            margin-top: 100px;
+        }   
+        input[type="text"], input[type="password"]{
+            width: 60%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-align: center;
+            
+        }    
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="">
+        <label for="firstname">First Name:</label>
+        <input type="text" name="First Name" id="firstname"> <br>
+        <label for="lastname">Last Name:</label>
+        <input type="text" name="Last Name" id="lastname"> <br>
+        <label for="email">Email:</label>
+        <input type="email" name="Email" id="email"> <br>
+        <label for="mobile">Mobile:</label>
+        <input type="text" name="Mobile" id="mobile"> <br>
+        <label for="D.O.B">D.O.B</label>
+        <input type="date" name="D.O.B" id="D.O.B"> <br>
+        <label for="department">Department:</label>
+        <input type="department" name="Department" id="department"> <br>
+        <label for="ID">ID:</label>
+        <input type="number" name="ID" id="ID"> <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

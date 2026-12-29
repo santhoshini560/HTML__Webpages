@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>camuLoginportal</title>
+    <style>
+        body{
+            background-clip: border-box;
+            background-image: url(mbu.png);
+            background-repeat: no-repeat;
+            background-size:cover;
+            background-position:center;
+            background-attachment: fixed;
+        }
+        form{
+            text-align: center;
+            background-color:white;
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+            height: 450px;
+            width: 400px;
+            margin: auto;
+            margin-top: 100px;
+        }
+        label{
+            display:flex;
+            margin-bottom: 10px;
+            font-weight: bold;
+            text-align: left;
+        }
+        input[type="text"], input[type="password"]{
+            width: 60%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>Camu</h2>
+    <form> 
+        <h1 style="text-align: center; color:red; font-size: 22px;">MOHAN BABU UNIVERSITY</h1>
+        <h3>LOGIN</h3>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required><br>
+        <label for="password">Password:</label> 
+        <input type="password" id="password" name="password" required><br>
+        <p>
+            <a href="forgotpassword.html" style="color: rgb(88, 199, 236); text-decoration: underline;">Forgot Password?</a>
+        </p>
+        <input type="submit" value="Login"> 
+        <h4>Or</h4>
+        <h4>Sign with Google</h4>
+        <a href="https://google.com"><img src="google.png" alt="Google Sign-In" style="width: 50px; height: 50px;"></a>
+    </form>
+</body>
+</html>
